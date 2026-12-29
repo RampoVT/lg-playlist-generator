@@ -25,14 +25,14 @@
     "X-Device-Publish-Flag": "N"
   },
   "authentication": {
-    "deviceSecret": "lM3eMmBm0xRY6FapTJ5P6c1zHa2SsL5b+ue1ZEG4irEPmTByk+R+48e5kwziG4cGW1krC0FZ/aF6jzcDLjX4Q726p9gI1CzATTVxY7q8ndFM53cAGWNfdsgM+kDnllDD+LK+BEbS7xcnGKnHp7VcLQ==",
-    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhaWMudHYud2lzZWxnLmNvbSIsImF1ZCI6WyJ3aXNlbGcuY29tIl0sImlhdCI6MTc5ODQ0ODE1NywiZXhwIjoxNzk4NDU1MzU3LCJtYWNBZGRyZXNzIjoiOGMyZjE4NjZhYjNlNTYxZWNiZjE4ZDllYmFhNzU0ZDY5ZGIwOTczYjE0YmI2MDEzNDRlNDNjYWUyYjU2ZjYyNzc4ODhmZjIwYzZiNDE5ZWEyMWNiM2VhNjlmN2ZlN2Q5MzcyNmIxYWQwMjdlMTc2NWNiZDFhMTk1ZTViMjZhYzQifQ.x787qzfjsK5MQmmL-8P3QTMb5RFyXUWuXakdzExg6BY",
-    "refreshToken": "11cfe428-0ad1-4240-8b43-2d4e181a38db:1799052957",
+    "deviceSecret": "2Dx2m4X5Inlo1hDE6CBvs0xqxe38k9U1Vtra+aNpbtYp5mTGavyUwgv9elB41B0nF2Dix/AXNsoREVO/2QZlpx6Xa5jYSWS/KeDlFO3I4FoxA0dSr3tGNJzYwr0ySCvwMQVl31jaCF3a5BHGJ+ZG3g==",
+    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhaWMudHYud2lzZWxnLmNvbSIsImF1ZCI6WyJ3aXNlbGcuY29tIl0sImlhdCI6MTc5ODUzNDQwMCwiZXhwIjoxNzk4NTQxNjAwLCJtYWNBZGRyZXNzIjoiOGMyZjE4NjZhYjNlNTYxZWNiZjE4ZDllYmFhNzU0ZDY5ZGIwOTczYjE0YmI2MDEzNDRlNDNjYWUyYjU2ZjYyNzc4ODhmZjIwYzZiNDE5ZWEyMWNiM2VhNjlmN2ZlN2Q5MzcyNmIxYWQwMjdlMTc2NWNiZDFhMTk1ZTViMjZhYzQifQ.cGxfvfIU8Z2S_Bnn3Iv6IV75tPmNAnOevhh619YEYRs",
+    "refreshToken": "b2e186c0-0f7e-496f-a774-aa373e7e6c13:1799139200",
     "deviceUniqueID": "8c2f1866ab3e561ecbf18d9ebaa754d69db0973b14bb601344e43cae2b56f6277888ff20c6b419ea21cb3ea69f7fe7d93726b1ad027e1765cbd1a195e5b26ac4",
     "accessTokenDuration": 6900000,
     "refreshTokenDuration": 604500000
   },
   "cluster": "AIC",
   "country": "CL",
-  "saved_at_unix": 1798448157.6168616
+  "saved_at_unix": 1798534401.002891
 }
